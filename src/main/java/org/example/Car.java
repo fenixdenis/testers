@@ -12,6 +12,7 @@ public class Car {
         this.doors = doors;
     }
 
+
     public static void changeDoors(Car car, int doors) {
         car.doors = doors;
     }
@@ -34,5 +35,6 @@ public class Car {
         changeColor(car1,car2);
         System.out.println(car1.color);
         System.out.println(car2.color);
+        System.out.println(1);
     }
 }
